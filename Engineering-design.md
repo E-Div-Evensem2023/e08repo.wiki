@@ -1,6 +1,6 @@
 Problem definition :
 ------------------
-The challenge is to create a smart cradle that caters to the needs of infants and provides a comfortable and safe sleeping environment for them. The smart cradle should have features that can help parents monitor their babies' activities and keep them safe. Moreover, the product must be affordable and fall within a budget of 3500rs. Also having Safety, Comfort, Convenience, Smart, Features, Affordability
+Design  a smart cradle that caters to the needs of infants and provides a comfortable and safe sleeping environment for them. The smart cradle should have features that can help parents monitor their babies' activities and keep them safe. Moreover, the product must be affordable and fall within a budget of 3500rs. Also having Safety, Comfort, Convenience, Smart, Features, Affordability
 
 
 1.1 Client - Designer
